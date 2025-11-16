@@ -1,0 +1,56 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-classpath
+'C:/Users/Usuario/.m2/repository/org/hibernate/orm/hibernate-core/7.1.1.Final/hibernate-core-7.1.1.Final.jar;C:/Users/Usuario/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.2.0/jakarta.persistence-api-3.2.0.jar;C:/Users/Usuario/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar;C:/Users/Usuario/.m2/repository/com/mysql/mysql-connector-j/9.4.0/mysql-connector-j-9.4.0.jar;C:/Users/Usuario/.m2/repository/com/google/protobuf/protobuf-java/4.31.1/protobuf-java-4.31.1.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'17'
+-sourcepath
+'C:/Users/Usuario/Documents/NetBeansProjects/IceQuickSystemV4/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/Usuario/Documents/NetBeansProjects/IceQuickSystemV4/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'IceQuickSystemV4 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'IceQuickSystemV4 1.0-SNAPSHOT API'
+br.com.senacead.icequicksystemav4.gui
+br.com.senacead.icequicksystemav4.persistencia
+br.com.senacead.icequicksystemav4.util
+br.com.senacead.icequicksystemv4
+C:\Users\Usuario\.m2\repository\org\hibernate\orm\hibernate-core\7.1.1.Final\hibernate-core-7.1.1.Final.jar = 1760970898076
+C:\Users\Usuario\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar = 1760970897224
+C:\Users\Usuario\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar = 1760970897084
+C:\Users\Usuario\.m2\repository\com\mysql\mysql-connector-j\9.4.0\mysql-connector-j-9.4.0.jar = 1760970897906
+C:\Users\Usuario\.m2\repository\com\google\protobuf\protobuf-java\4.31.1\protobuf-java-4.31.1.jar = 1760970897894
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\src\main\java = 1762731018753
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\allclasses-index.html = 1763028521920
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\allpackages-index.html = 1763028521924
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\element-list = 1763028521586
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\help-doc.html = 1763028521987
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\index-all.html = 1763028521977
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\index.html = 1763028521890
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\jquery-ui.overrides.css = 1763028522020
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\member-search-index.js = 1763028521934
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\module-search-index.js = 1763028521926
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\overview-summary.html = 1763028521981
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\overview-tree.html = 1763028521884
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\package-search-index.js = 1763028521929
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\script.js = 1763028521994
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\search.js = 1763028521998
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\serialized-form.html = 1763028521714
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\stylesheet.css = 1763028521991
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\tag-search-index.js = 1763028521936
+C:\Users\Usuario\Documents\NetBeansProjects\IceQuickSystemV4\target\reports\apidocs\type-search-index.js = 1763028521931
